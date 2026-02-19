@@ -1,0 +1,37 @@
+PS C:\Users\GOURY NANDANA\Desktop\VERILOG> iverilog -o mips.out pipe_MIPS32.v test_mips32_tb.v
+>> 
+PS C:\Users\GOURY NANDANA\Desktop\VERILOG> vvp mips.out
+>>
+VCD info: dumpfile mips.vcd opened for output.
+===== Register Values =====
+R0 = 0
+R1 = 10
+R2 = 20
+R3 = 25
+R4 = 30
+R5 = 29
+test_mips32_tb.v:60: $finish called at 350 mips.vcd
+>> C:\Users\GOURY NANDANA\Desktop\VERILOG>
+mips.vcd : The term 'mips.vcd' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ mips.vcd
++ ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (mips.vcd:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+
+Suggestion [3,General]: The command mips.vcd was not found, but does exist in the current location. Windows PowerShell does not load commands from the current location by default. If you trust this command, instead type: ".\mips.vcd". See "get-help about_Command_Precedence" for more details.
+PS C:\Users\GOURY NANDANA\Desktop\VERILOG> vvp mips.out
+>>
+VCD info: dumpfile mips.vcd opened for output.
+===== Register Values =====
+R0 = 0
+R1 = 10
+R2 = 20
+R3 = 25
+R4 = 30
+R5 = 29
+test_mips32_tb.v:60: $finish called at 350 (1s)
+PS C:\Users\GOURY NANDANA\Desktop\VERILOG>
+
